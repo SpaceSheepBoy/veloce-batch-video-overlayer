@@ -1,38 +1,38 @@
 # Veloce Batch Video Overlayer
 
-A professional desktop application for batch overlaying images onto videos. Perfect for creating multiple video variations with different comment overlays, logos, or graphics - ideal for social media content creation.
+A simple desktop app that lets you add images on top of videos. Perfect for making Instagram Reels or TikTok videos with different comment overlays, logos, or graphics.
 
-![Sample Comment Overlay](postfully-instagram-comment-1768484458604.png)
+![Veloce Batch Video Overlayer](app-screenshot.png)
 
 ## Features
 
-- 📹 **Video Overlay Processing**: Overlay multiple images onto a single video with precise control
-- 🎯 **Batch Export**: Generate multiple video variations simultaneously
-- ⚙️ **Precise Controls**: Adjust position, scale, opacity, timing, and duration for each overlay
-- 🎨 **Visual Editor**: Real-time preview with drag-and-drop interface
-- ⚡ **Fast Processing**: Uses native FFmpeg for hardware-accelerated video encoding
-- 🔊 **Audio Preservation**: Original video audio is preserved in all exports
+- 📹 **Add Images to Videos**: Put multiple images on top of your video
+- 🎯 **Export Many at Once**: Create multiple video versions at the same time
+- ⚙️ **Easy Controls**: Move images around, make them bigger or smaller, adjust how see-through they are, and set when they appear
+- 🎨 **See Before You Export**: Watch your video with overlays in real-time before saving
+- ⚡ **Fast**: Uses FFmpeg to process videos quickly
+- 🔊 **Keeps Audio**: Your video's sound stays the same in all exports
 
-## Use Cases
+## What You Can Do
 
-- Creating Instagram Reels/TikTok videos with different comment overlays
-- Adding logos or watermarks to video batches
-- Generating social media content variations
-- Testing different graphic placements on videos
+- Make Instagram Reels or TikTok videos with different comment overlays
+- Add logos or watermarks to multiple videos at once
+- Create different versions of the same video for social media
+- Test how different graphics look on your video
 
 ## Instagram Comment Generator
 
-For generating comment overlay images, check out:  
+Want to make comment overlay images? Check out:  
 **https://postfully.app/tools/instagram-comment-generator/**
 
-This tool helps you create realistic Instagram comment overlays that can be used with Veloce for batch video processing.
+This tool helps you create realistic Instagram comment overlays that you can use with Veloce.
 
 ## Getting Started
 
-### Prerequisites
+### What You Need
 
-- Node.js 18+ installed
-- macOS (for Electron build)
+- Node.js 18 or newer
+- macOS (for building the desktop app)
 
 ### Installation
 
@@ -47,76 +47,76 @@ cd veloce-batch-video-overlayer
 npm install
 ```
 
-3. Run the application:
+3. Run the app:
 
-**Web Version (Browser):**
+**In Your Browser:**
 ```bash
 npm run dev
 ```
-The app will be available at `http://localhost:3000`
+Open `http://localhost:3000` in your browser
 
-**Electron Desktop App (Recommended):**
+**Desktop App (Recommended):**
 ```bash
 npm run electron:dev
 ```
 This will:
-1. Build the Vite app
-2. Compile the Electron TypeScript files
-3. Launch the app in Electron with native FFmpeg access
+1. Build the app
+2. Compile the code
+3. Open the desktop app with faster video processing
 
-> 💡 **Note**: The Electron version uses native FFmpeg for faster video processing, while the web version uses FFmpeg.wasm (slower but works in browser).
+> 💡 **Tip**: The desktop app is faster because it uses your computer's built-in video processing. The browser version is slower but works anywhere.
 
-### Building for Production
+### Building for Distribution
 
-Build the Electron desktop app:
+To create a desktop app you can share:
 ```bash
 npm run electron:build
 ```
 
-This creates a distributable `.dmg` file in the `release/` directory.
+This creates a `.dmg` file in the `release/` folder that you can share with others.
 
-## Usage
+## How to Use
 
-1. **Upload Video**: Drag and drop or select your base video file
-2. **Add Overlays**: Upload multiple images to overlay on the video
-3. **Configure Settings**: 
-   - Adjust position (X, Y coordinates)
-   - Set scale (percentage)
-   - Configure opacity
-   - Set timing (start time and duration)
-   - Use "Apply to All" to copy settings across overlays
-4. **Batch Export**: Export all variations at once with progress tracking
+1. **Upload Your Video**: Drag and drop or click to choose your video
+2. **Add Images**: Upload one or more images you want to put on your video
+3. **Set Them Up**: 
+   - Move images to where you want them (X, Y position)
+   - Make them bigger or smaller
+   - Change how see-through they are
+   - Choose when they appear and how long they show
+   - Use "Apply to All" to copy the same settings to all overlays
+4. **Export Everything**: Click export to create all your video variations at once
 
 ## Technology Stack
 
-- **React 19** - UI framework
-- **TypeScript** - Type safety
-- **Vite** - Build tool
-- **Electron** - Desktop application framework
-- **FFmpeg** - Video processing (native for Electron, WASM for web)
-- **Tailwind CSS** - Styling
+- **React 19** - Makes the user interface
+- **TypeScript** - Makes the code more reliable
+- **Vite** - Builds the app quickly
+- **Electron** - Turns it into a desktop app
+- **FFmpeg** - Processes videos
+- **Tailwind CSS** - Makes it look nice
 
 ## Project Structure
 
 ```
-├── components/        # React components (Editor, ExportProgress)
-├── electron/         # Electron main process and preload scripts
-├── hooks/            # Custom React hooks (useFFmpegExport)
-├── lib/ffmpeg/       # FFmpeg service and video processor
-└── types.ts          # TypeScript type definitions
+├── components/        # UI components (Editor, ExportProgress)
+├── electron/         # Desktop app code
+├── hooks/            # Reusable code functions
+├── lib/ffmpeg/       # Video processing code
+└── types.ts          # Type definitions
 ```
 
 ## Development
 
-### Available Scripts
+### Available Commands
 
-- `npm run dev` - Start development server (web version at http://localhost:3000)
-- `npm run build` - Build web version for production
-- `npm run electron:dev` - Run Electron app in development
-  - Builds the Vite app
-  - Compiles the Electron TypeScript files
-  - Launches the app in Electron with native FFmpeg access
-- `npm run electron:build` - Build Electron app for distribution (creates .dmg file)
+- `npm run dev` - Run app in browser (http://localhost:3000)
+- `npm run build` - Build web version
+- `npm run electron:dev` - Run desktop app
+  - Builds the app
+  - Compiles the code
+  - Opens the desktop app with fast video processing
+- `npm run electron:build` - Create a desktop app file (.dmg)
 
 ## Author
 
@@ -124,11 +124,11 @@ This creates a distributable `.dmg` file in the `release/` directory.
 
 ## License
 
-This project is open source and available for public use.
+This project is open source and free to use.
 
 ## Contributing
 
-Contributions, issues, and feature requests are welcome!
+Contributions, issues, and ideas are welcome!
 
 ---
 
